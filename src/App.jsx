@@ -1,14 +1,17 @@
-import { useState } from 'react'
-import './App.css'
+import React from "react";
+import TaskManager from "./TaskManager";
+import Dashboard from "./Dashboard";
+import Logs from "./Logs";
 
 function App() {
-
-
   return (
-    <>
-      <h1>Hlo</h1>
-    </>
-  )
+    <div>
+      <h1>Task Scheduler System</h1>
+      <TaskManager />
+      <Dashboard />
+      <Logs />
+    </div>
+  );
 }
 
-export default App
+export default App;
